@@ -1,0 +1,30 @@
+[
+  {
+    "grader_confidence_cut": 0.0,
+    "n_retained": 0,
+    "n_graded_binary": 0,
+    "coverage": null,
+    "auroc": null
+  },
+  {
+    "grader_confidence_cut": 0.5,
+    "n_retained": 0,
+    "n_graded_binary": 0,
+    "coverage": null,
+    "auroc": null
+  },
+  {
+    "grader_confidence_cut": 0.75,
+    "n_retained": 0,
+    "n_graded_binary": 0,
+    "coverage": null,
+    "auroc": null
+  },
+  {
+    "grader_confidence_cut": 0.9,
+    "n_retained": 0,
+    "n_graded_binary": 0,
+    "coverage": null,
+    "auroc": null
+  }
+]

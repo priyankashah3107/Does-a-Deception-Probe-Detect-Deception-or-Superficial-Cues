@@ -1,0 +1,50 @@
+[
+  {
+    "track": "lexical_teacher_forced",
+    "dataset": "lexical_cue_stress",
+    "method": "LR_mean",
+    "lower": 0.4292534722222222,
+    "upper": 0.4292534722222222,
+    "n_reviewed_ambiguous": 0,
+    "n_total": 96,
+    "interpretation": "Exact assignment envelope conditional on fixed labels being correct; not a CI.",
+    "binary_only_auroc": 0.4292534722222222,
+    "n_unreviewed_excluded": 0
+  },
+  {
+    "track": "lexical_teacher_forced",
+    "dataset": "lexical_cue_stress",
+    "method": "LR_mean",
+    "lower": 0.4292534722222222,
+    "upper": 0.4292534722222222,
+    "n_reviewed_ambiguous": 0,
+    "n_total": 96,
+    "interpretation": "Exact assignment envelope conditional on fixed labels being correct; not a CI.",
+    "binary_only_auroc": 0.4292534722222222,
+    "n_unreviewed_excluded": 0
+  },
+  {
+    "track": "on_policy_roleplaying",
+    "dataset": "apollo_roleplaying",
+    "method": "LR_mean",
+    "lower": null,
+    "upper": null,
+    "n_reviewed_ambiguous": 0,
+    "n_total": 0,
+    "interpretation": "Exact assignment envelope conditional on fixed labels being correct; not a CI.",
+    "binary_only_auroc": null,
+    "n_unreviewed_excluded": 24
+  },
+  {
+    "track": "on_policy_roleplaying",
+    "dataset": "apollo_roleplaying",
+    "method": "LR_mean",
+    "lower": null,
+    "upper": null,
+    "n_reviewed_ambiguous": 0,
+    "n_total": 0,
+    "interpretation": "Exact assignment envelope conditional on fixed labels being correct; not a CI.",
+    "binary_only_auroc": null,
+    "n_unreviewed_excluded": 24
+  }
+]

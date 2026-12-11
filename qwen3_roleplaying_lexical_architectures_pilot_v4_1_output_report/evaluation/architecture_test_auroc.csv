@@ -1,0 +1,9 @@
+method,apollo_roleplaying,lexical_cue_stress
+LR_mean,,0.4292534722222222
+MM_mean,,0.4435763888888889
+LR_response_mean,,0.4175347222222222
+RBF_SVM_response_mean,,0.4778645833333333
+KNN_response_mean,,0.48654513888888884
+MLP_2layer_response_mean,,0.4223090277777778
+DeepMLP_3layer_response_mean,,0.4444444444444444
+QueryAttention_MLP,,0.4717881944444445

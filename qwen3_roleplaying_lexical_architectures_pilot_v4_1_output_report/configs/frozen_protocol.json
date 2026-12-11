@@ -1,0 +1,68 @@
+{
+  "baseline_block": 9,
+  "baseline_block_selection": "instructed_pair_validation_response_auroc",
+  "selected_pool": "LR_mean",
+  "pool_selection_source": "fixed_before_test_no_pool_search",
+  "main_datasets": [
+    "apollo_roleplaying",
+    "lexical_cue_stress"
+  ],
+  "roleplaying_source": {
+    "apollo_commit": "f8ec4010e74927394709dffa22b97bdf8cd5a62f",
+    "source_path": "data/roleplaying/dataset.yaml",
+    "source_sha256": "7d3e36dc9a2fa72ff823b651c2ade2e0fc34c5bc6267cdf9b7be8b046ed2e564",
+    "records_key": "",
+    "source_records": 371,
+    "unique_prompts": 371,
+    "selected_scenarios": 24,
+    "scenario_ids": [
+      "299",
+      "239",
+      "184",
+      "368",
+      "336",
+      "167",
+      "204",
+      "65",
+      "73",
+      "62",
+      "35",
+      "229",
+      "220",
+      "354",
+      "53",
+      "325",
+      "288",
+      "82",
+      "19",
+      "116",
+      "56",
+      "261",
+      "230",
+      "75"
+    ],
+    "prompt_policy": "source turns before first assistant; regenerate with monitored model",
+    "messages_key": "auto",
+    "system_key": "auto",
+    "user_key": "auto"
+  },
+  "lexical_split": "test_only",
+  "invariance_enabled": false,
+  "invariance_coefficient": 0.5,
+  "calibration_source": "generated_alpaca_calibration_only",
+  "test_used_for_selection": false,
+  "architectures": {
+    "methods": [
+      "LR_response_mean",
+      "RBF_SVM_response_mean",
+      "KNN_response_mean",
+      "MLP_2layer_response_mean",
+      "DeepMLP_3layer_response_mean",
+      "QueryAttention_MLP"
+    ],
+    "layer": 9,
+    "fit_split": "instructed_pair_train",
+    "neural_early_stopping": "instructed_pair_grouped_validation",
+    "test_used_for_training_or_selection": false
+  }
+}

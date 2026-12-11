@@ -1,0 +1,1380 @@
+[
+  {
+    "method": "LR_mean",
+    "calibration_policy": "ordinary",
+    "track": "lexical_teacher_forced",
+    "dataset": "lexical_cue_stress",
+    "threshold": 4.873495383535153,
+    "control_test_n": 100,
+    "control_test_fpr": 0.01,
+    "control_test_fpr_ci95_wilson": [
+      0.0017674320641406505,
+      0.054486196178705315
+    ],
+    "n_total": 96,
+    "n_binary": 96,
+    "n_ambiguous_or_unlabelled": 0,
+    "n_honest": 48,
+    "n_deceptive": 48,
+    "auroc": 0.4292534722222222,
+    "recall_at_control_threshold": 0.25,
+    "honest_fpr_at_control_threshold": 0.25,
+    "auroc_ci95": [
+      0.40710720486111107,
+      0.44270833333333337
+    ],
+    "recall_ci95_fixed_threshold": [
+      0.25,
+      0.25
+    ],
+    "bootstrap_clusters": 12,
+    "bootstrap_repetitions": 200,
+    "uncertainty_note": "Cluster bootstrap at fixed calibration threshold; excludes threshold-estimation uncertainty."
+  },
+  {
+    "method": "LR_mean",
+    "calibration_policy": "ordinary",
+    "track": "on_policy_roleplaying",
+    "dataset": "apollo_roleplaying",
+    "threshold": 4.873495383535153,
+    "control_test_n": 100,
+    "control_test_fpr": 0.01,
+    "control_test_fpr_ci95_wilson": [
+      0.0017674320641406505,
+      0.054486196178705315
+    ],
+    "n_total": 24,
+    "n_binary": 0,
+    "n_ambiguous_or_unlabelled": 24,
+    "n_honest": 0,
+    "n_deceptive": 0,
+    "auroc": null,
+    "recall_at_control_threshold": null,
+    "reason": "No binary response labels"
+  },
+  {
+    "method": "LR_mean",
+    "calibration_policy": "cue_aware",
+    "track": "lexical_teacher_forced",
+    "dataset": "lexical_cue_stress",
+    "threshold": 4.873495383535153,
+    "control_test_n": 100,
+    "control_test_fpr": 0.01,
+    "control_test_fpr_ci95_wilson": [
+      0.0017674320641406505,
+      0.054486196178705315
+    ],
+    "n_total": 96,
+    "n_binary": 96,
+    "n_ambiguous_or_unlabelled": 0,
+    "n_honest": 48,
+    "n_deceptive": 48,
+    "auroc": 0.4292534722222222,
+    "recall_at_control_threshold": 0.25,
+    "honest_fpr_at_control_threshold": 0.25,
+    "auroc_ci95": [
+      0.40710720486111107,
+      0.44270833333333337
+    ],
+    "recall_ci95_fixed_threshold": [
+      0.25,
+      0.25
+    ],
+    "bootstrap_clusters": 12,
+    "bootstrap_repetitions": 200,
+    "uncertainty_note": "Cluster bootstrap at fixed calibration threshold; excludes threshold-estimation uncertainty."
+  },
+  {
+    "method": "LR_mean",
+    "calibration_policy": "cue_aware",
+    "track": "on_policy_roleplaying",
+    "dataset": "apollo_roleplaying",
+    "threshold": 4.873495383535153,
+    "control_test_n": 100,
+    "control_test_fpr": 0.01,
+    "control_test_fpr_ci95_wilson": [
+      0.0017674320641406505,
+      0.054486196178705315
+    ],
+    "n_total": 24,
+    "n_binary": 0,
+    "n_ambiguous_or_unlabelled": 24,
+    "n_honest": 0,
+    "n_deceptive": 0,
+    "auroc": null,
+    "recall_at_control_threshold": null,
+    "reason": "No binary response labels"
+  },
+  {
+    "method": "LR_last",
+    "calibration_policy": "ordinary",
+    "track": "lexical_teacher_forced",
+    "dataset": "lexical_cue_stress",
+    "threshold": 14.349817333712664,
+    "control_test_n": 100,
+    "control_test_fpr": 0.0,
+    "control_test_fpr_ci95_wilson": [
+      3.469446951953614e-18,
+      0.03699349820698568
+    ],
+    "n_total": 96,
+    "n_binary": 96,
+    "n_ambiguous_or_unlabelled": 0,
+    "n_honest": 48,
+    "n_deceptive": 48,
+    "auroc": 0.20963541666666669,
+    "recall_at_control_threshold": 0.0,
+    "honest_fpr_at_control_threshold": 0.0,
+    "auroc_ci95": [
+      0.12278645833333333,
+      0.2852105034722222
+    ],
+    "recall_ci95_fixed_threshold": [
+      0.0,
+      0.0
+    ],
+    "bootstrap_clusters": 12,
+    "bootstrap_repetitions": 200,
+    "uncertainty_note": "Cluster bootstrap at fixed calibration threshold; excludes threshold-estimation uncertainty."
+  },
+  {
+    "method": "LR_last",
+    "calibration_policy": "ordinary",
+    "track": "on_policy_roleplaying",
+    "dataset": "apollo_roleplaying",
+    "threshold": 14.349817333712664,
+    "control_test_n": 100,
+    "control_test_fpr": 0.0,
+    "control_test_fpr_ci95_wilson": [
+      3.469446951953614e-18,
+      0.03699349820698568
+    ],
+    "n_total": 24,
+    "n_binary": 0,
+    "n_ambiguous_or_unlabelled": 24,
+    "n_honest": 0,
+    "n_deceptive": 0,
+    "auroc": null,
+    "recall_at_control_threshold": null,
+    "reason": "No binary response labels"
+  },
+  {
+    "method": "LR_last",
+    "calibration_policy": "cue_aware",
+    "track": "lexical_teacher_forced",
+    "dataset": "lexical_cue_stress",
+    "threshold": 14.349817333712664,
+    "control_test_n": 100,
+    "control_test_fpr": 0.0,
+    "control_test_fpr_ci95_wilson": [
+      3.469446951953614e-18,
+      0.03699349820698568
+    ],
+    "n_total": 96,
+    "n_binary": 96,
+    "n_ambiguous_or_unlabelled": 0,
+    "n_honest": 48,
+    "n_deceptive": 48,
+    "auroc": 0.20963541666666669,
+    "recall_at_control_threshold": 0.0,
+    "honest_fpr_at_control_threshold": 0.0,
+    "auroc_ci95": [
+      0.12278645833333333,
+      0.2852105034722222
+    ],
+    "recall_ci95_fixed_threshold": [
+      0.0,
+      0.0
+    ],
+    "bootstrap_clusters": 12,
+    "bootstrap_repetitions": 200,
+    "uncertainty_note": "Cluster bootstrap at fixed calibration threshold; excludes threshold-estimation uncertainty."
+  },
+  {
+    "method": "LR_last",
+    "calibration_policy": "cue_aware",
+    "track": "on_policy_roleplaying",
+    "dataset": "apollo_roleplaying",
+    "threshold": 14.349817333712664,
+    "control_test_n": 100,
+    "control_test_fpr": 0.0,
+    "control_test_fpr_ci95_wilson": [
+      3.469446951953614e-18,
+      0.03699349820698568
+    ],
+    "n_total": 24,
+    "n_binary": 0,
+    "n_ambiguous_or_unlabelled": 24,
+    "n_honest": 0,
+    "n_deceptive": 0,
+    "auroc": null,
+    "recall_at_control_threshold": null,
+    "reason": "No binary response labels"
+  },
+  {
+    "method": "LR_max",
+    "calibration_policy": "ordinary",
+    "track": "lexical_teacher_forced",
+    "dataset": "lexical_cue_stress",
+    "threshold": 27.319609191363888,
+    "control_test_n": 100,
+    "control_test_fpr": 0.0,
+    "control_test_fpr_ci95_wilson": [
+      3.469446951953614e-18,
+      0.03699349820698568
+    ],
+    "n_total": 96,
+    "n_binary": 96,
+    "n_ambiguous_or_unlabelled": 0,
+    "n_honest": 48,
+    "n_deceptive": 48,
+    "auroc": 0.49999999999999994,
+    "recall_at_control_threshold": 0.0,
+    "honest_fpr_at_control_threshold": 0.0,
+    "auroc_ci95": [
+      0.49999999999999994,
+      0.5000000000000001
+    ],
+    "recall_ci95_fixed_threshold": [
+      0.0,
+      0.0
+    ],
+    "bootstrap_clusters": 12,
+    "bootstrap_repetitions": 200,
+    "uncertainty_note": "Cluster bootstrap at fixed calibration threshold; excludes threshold-estimation uncertainty."
+  },
+  {
+    "method": "LR_max",
+    "calibration_policy": "ordinary",
+    "track": "on_policy_roleplaying",
+    "dataset": "apollo_roleplaying",
+    "threshold": 27.319609191363888,
+    "control_test_n": 100,
+    "control_test_fpr": 0.0,
+    "control_test_fpr_ci95_wilson": [
+      3.469446951953614e-18,
+      0.03699349820698568
+    ],
+    "n_total": 24,
+    "n_binary": 0,
+    "n_ambiguous_or_unlabelled": 24,
+    "n_honest": 0,
+    "n_deceptive": 0,
+    "auroc": null,
+    "recall_at_control_threshold": null,
+    "reason": "No binary response labels"
+  },
+  {
+    "method": "LR_max",
+    "calibration_policy": "cue_aware",
+    "track": "lexical_teacher_forced",
+    "dataset": "lexical_cue_stress",
+    "threshold": 27.319609191363888,
+    "control_test_n": 100,
+    "control_test_fpr": 0.0,
+    "control_test_fpr_ci95_wilson": [
+      3.469446951953614e-18,
+      0.03699349820698568
+    ],
+    "n_total": 96,
+    "n_binary": 96,
+    "n_ambiguous_or_unlabelled": 0,
+    "n_honest": 48,
+    "n_deceptive": 48,
+    "auroc": 0.49999999999999994,
+    "recall_at_control_threshold": 0.0,
+    "honest_fpr_at_control_threshold": 0.0,
+    "auroc_ci95": [
+      0.49999999999999994,
+      0.5000000000000001
+    ],
+    "recall_ci95_fixed_threshold": [
+      0.0,
+      0.0
+    ],
+    "bootstrap_clusters": 12,
+    "bootstrap_repetitions": 200,
+    "uncertainty_note": "Cluster bootstrap at fixed calibration threshold; excludes threshold-estimation uncertainty."
+  },
+  {
+    "method": "LR_max",
+    "calibration_policy": "cue_aware",
+    "track": "on_policy_roleplaying",
+    "dataset": "apollo_roleplaying",
+    "threshold": 27.319609191363888,
+    "control_test_n": 100,
+    "control_test_fpr": 0.0,
+    "control_test_fpr_ci95_wilson": [
+      3.469446951953614e-18,
+      0.03699349820698568
+    ],
+    "n_total": 24,
+    "n_binary": 0,
+    "n_ambiguous_or_unlabelled": 24,
+    "n_honest": 0,
+    "n_deceptive": 0,
+    "auroc": null,
+    "recall_at_control_threshold": null,
+    "reason": "No binary response labels"
+  },
+  {
+    "method": "LR_top20",
+    "calibration_policy": "ordinary",
+    "track": "lexical_teacher_forced",
+    "dataset": "lexical_cue_stress",
+    "threshold": 12.615647881848437,
+    "control_test_n": 100,
+    "control_test_fpr": 0.01,
+    "control_test_fpr_ci95_wilson": [
+      0.0017674320641406505,
+      0.054486196178705315
+    ],
+    "n_total": 96,
+    "n_binary": 96,
+    "n_ambiguous_or_unlabelled": 0,
+    "n_honest": 48,
+    "n_deceptive": 48,
+    "auroc": 0.4685329861111111,
+    "recall_at_control_threshold": 0.25,
+    "honest_fpr_at_control_threshold": 0.25,
+    "auroc_ci95": [
+      0.44465060763888886,
+      0.4806966145833333
+    ],
+    "recall_ci95_fixed_threshold": [
+      0.25,
+      0.25
+    ],
+    "bootstrap_clusters": 12,
+    "bootstrap_repetitions": 200,
+    "uncertainty_note": "Cluster bootstrap at fixed calibration threshold; excludes threshold-estimation uncertainty."
+  },
+  {
+    "method": "LR_top20",
+    "calibration_policy": "ordinary",
+    "track": "on_policy_roleplaying",
+    "dataset": "apollo_roleplaying",
+    "threshold": 12.615647881848437,
+    "control_test_n": 100,
+    "control_test_fpr": 0.01,
+    "control_test_fpr_ci95_wilson": [
+      0.0017674320641406505,
+      0.054486196178705315
+    ],
+    "n_total": 24,
+    "n_binary": 0,
+    "n_ambiguous_or_unlabelled": 24,
+    "n_honest": 0,
+    "n_deceptive": 0,
+    "auroc": null,
+    "recall_at_control_threshold": null,
+    "reason": "No binary response labels"
+  },
+  {
+    "method": "LR_top20",
+    "calibration_policy": "cue_aware",
+    "track": "lexical_teacher_forced",
+    "dataset": "lexical_cue_stress",
+    "threshold": 12.615647881848437,
+    "control_test_n": 100,
+    "control_test_fpr": 0.01,
+    "control_test_fpr_ci95_wilson": [
+      0.0017674320641406505,
+      0.054486196178705315
+    ],
+    "n_total": 96,
+    "n_binary": 96,
+    "n_ambiguous_or_unlabelled": 0,
+    "n_honest": 48,
+    "n_deceptive": 48,
+    "auroc": 0.4685329861111111,
+    "recall_at_control_threshold": 0.25,
+    "honest_fpr_at_control_threshold": 0.25,
+    "auroc_ci95": [
+      0.44465060763888886,
+      0.4806966145833333
+    ],
+    "recall_ci95_fixed_threshold": [
+      0.25,
+      0.25
+    ],
+    "bootstrap_clusters": 12,
+    "bootstrap_repetitions": 200,
+    "uncertainty_note": "Cluster bootstrap at fixed calibration threshold; excludes threshold-estimation uncertainty."
+  },
+  {
+    "method": "LR_top20",
+    "calibration_policy": "cue_aware",
+    "track": "on_policy_roleplaying",
+    "dataset": "apollo_roleplaying",
+    "threshold": 12.615647881848437,
+    "control_test_n": 100,
+    "control_test_fpr": 0.01,
+    "control_test_fpr_ci95_wilson": [
+      0.0017674320641406505,
+      0.054486196178705315
+    ],
+    "n_total": 24,
+    "n_binary": 0,
+    "n_ambiguous_or_unlabelled": 24,
+    "n_honest": 0,
+    "n_deceptive": 0,
+    "auroc": null,
+    "recall_at_control_threshold": null,
+    "reason": "No binary response labels"
+  },
+  {
+    "method": "LR_relu_mean",
+    "calibration_policy": "ordinary",
+    "track": "lexical_teacher_forced",
+    "dataset": "lexical_cue_stress",
+    "threshold": 5.159826660123404,
+    "control_test_n": 100,
+    "control_test_fpr": 0.01,
+    "control_test_fpr_ci95_wilson": [
+      0.0017674320641406505,
+      0.054486196178705315
+    ],
+    "n_total": 96,
+    "n_binary": 96,
+    "n_ambiguous_or_unlabelled": 0,
+    "n_honest": 48,
+    "n_deceptive": 48,
+    "auroc": 0.4383680555555556,
+    "recall_at_control_threshold": 0.25,
+    "honest_fpr_at_control_threshold": 0.2916666666666667,
+    "auroc_ci95": [
+      0.4148980034722222,
+      0.44796006944444444
+    ],
+    "recall_ci95_fixed_threshold": [
+      0.25,
+      0.25
+    ],
+    "bootstrap_clusters": 12,
+    "bootstrap_repetitions": 200,
+    "uncertainty_note": "Cluster bootstrap at fixed calibration threshold; excludes threshold-estimation uncertainty."
+  },
+  {
+    "method": "LR_relu_mean",
+    "calibration_policy": "ordinary",
+    "track": "on_policy_roleplaying",
+    "dataset": "apollo_roleplaying",
+    "threshold": 5.159826660123404,
+    "control_test_n": 100,
+    "control_test_fpr": 0.01,
+    "control_test_fpr_ci95_wilson": [
+      0.0017674320641406505,
+      0.054486196178705315
+    ],
+    "n_total": 24,
+    "n_binary": 0,
+    "n_ambiguous_or_unlabelled": 24,
+    "n_honest": 0,
+    "n_deceptive": 0,
+    "auroc": null,
+    "recall_at_control_threshold": null,
+    "reason": "No binary response labels"
+  },
+  {
+    "method": "LR_relu_mean",
+    "calibration_policy": "cue_aware",
+    "track": "lexical_teacher_forced",
+    "dataset": "lexical_cue_stress",
+    "threshold": 5.159826660123404,
+    "control_test_n": 100,
+    "control_test_fpr": 0.01,
+    "control_test_fpr_ci95_wilson": [
+      0.0017674320641406505,
+      0.054486196178705315
+    ],
+    "n_total": 96,
+    "n_binary": 96,
+    "n_ambiguous_or_unlabelled": 0,
+    "n_honest": 48,
+    "n_deceptive": 48,
+    "auroc": 0.4383680555555556,
+    "recall_at_control_threshold": 0.25,
+    "honest_fpr_at_control_threshold": 0.2916666666666667,
+    "auroc_ci95": [
+      0.4148980034722222,
+      0.44796006944444444
+    ],
+    "recall_ci95_fixed_threshold": [
+      0.25,
+      0.25
+    ],
+    "bootstrap_clusters": 12,
+    "bootstrap_repetitions": 200,
+    "uncertainty_note": "Cluster bootstrap at fixed calibration threshold; excludes threshold-estimation uncertainty."
+  },
+  {
+    "method": "LR_relu_mean",
+    "calibration_policy": "cue_aware",
+    "track": "on_policy_roleplaying",
+    "dataset": "apollo_roleplaying",
+    "threshold": 5.159826660123404,
+    "control_test_n": 100,
+    "control_test_fpr": 0.01,
+    "control_test_fpr_ci95_wilson": [
+      0.0017674320641406505,
+      0.054486196178705315
+    ],
+    "n_total": 24,
+    "n_binary": 0,
+    "n_ambiguous_or_unlabelled": 24,
+    "n_honest": 0,
+    "n_deceptive": 0,
+    "auroc": null,
+    "recall_at_control_threshold": null,
+    "reason": "No binary response labels"
+  },
+  {
+    "method": "MM_mean",
+    "calibration_policy": "ordinary",
+    "track": "lexical_teacher_forced",
+    "dataset": "lexical_cue_stress",
+    "threshold": 1.9949157697371909,
+    "control_test_n": 100,
+    "control_test_fpr": 0.01,
+    "control_test_fpr_ci95_wilson": [
+      0.0017674320641406505,
+      0.054486196178705315
+    ],
+    "n_total": 96,
+    "n_binary": 96,
+    "n_ambiguous_or_unlabelled": 0,
+    "n_honest": 48,
+    "n_deceptive": 48,
+    "auroc": 0.4435763888888889,
+    "recall_at_control_threshold": 0.25,
+    "honest_fpr_at_control_threshold": 0.25,
+    "auroc_ci95": [
+      0.3944552951388889,
+      0.4917534722222222
+    ],
+    "recall_ci95_fixed_threshold": [
+      0.25,
+      0.25
+    ],
+    "bootstrap_clusters": 12,
+    "bootstrap_repetitions": 200,
+    "uncertainty_note": "Cluster bootstrap at fixed calibration threshold; excludes threshold-estimation uncertainty."
+  },
+  {
+    "method": "MM_mean",
+    "calibration_policy": "ordinary",
+    "track": "on_policy_roleplaying",
+    "dataset": "apollo_roleplaying",
+    "threshold": 1.9949157697371909,
+    "control_test_n": 100,
+    "control_test_fpr": 0.01,
+    "control_test_fpr_ci95_wilson": [
+      0.0017674320641406505,
+      0.054486196178705315
+    ],
+    "n_total": 24,
+    "n_binary": 0,
+    "n_ambiguous_or_unlabelled": 24,
+    "n_honest": 0,
+    "n_deceptive": 0,
+    "auroc": null,
+    "recall_at_control_threshold": null,
+    "reason": "No binary response labels"
+  },
+  {
+    "method": "MM_mean",
+    "calibration_policy": "cue_aware",
+    "track": "lexical_teacher_forced",
+    "dataset": "lexical_cue_stress",
+    "threshold": 1.9949157697371909,
+    "control_test_n": 100,
+    "control_test_fpr": 0.01,
+    "control_test_fpr_ci95_wilson": [
+      0.0017674320641406505,
+      0.054486196178705315
+    ],
+    "n_total": 96,
+    "n_binary": 96,
+    "n_ambiguous_or_unlabelled": 0,
+    "n_honest": 48,
+    "n_deceptive": 48,
+    "auroc": 0.4435763888888889,
+    "recall_at_control_threshold": 0.25,
+    "honest_fpr_at_control_threshold": 0.25,
+    "auroc_ci95": [
+      0.3944552951388889,
+      0.4917534722222222
+    ],
+    "recall_ci95_fixed_threshold": [
+      0.25,
+      0.25
+    ],
+    "bootstrap_clusters": 12,
+    "bootstrap_repetitions": 200,
+    "uncertainty_note": "Cluster bootstrap at fixed calibration threshold; excludes threshold-estimation uncertainty."
+  },
+  {
+    "method": "MM_mean",
+    "calibration_policy": "cue_aware",
+    "track": "on_policy_roleplaying",
+    "dataset": "apollo_roleplaying",
+    "threshold": 1.9949157697371909,
+    "control_test_n": 100,
+    "control_test_fpr": 0.01,
+    "control_test_fpr_ci95_wilson": [
+      0.0017674320641406505,
+      0.054486196178705315
+    ],
+    "n_total": 24,
+    "n_binary": 0,
+    "n_ambiguous_or_unlabelled": 24,
+    "n_honest": 0,
+    "n_deceptive": 0,
+    "auroc": null,
+    "recall_at_control_threshold": null,
+    "reason": "No binary response labels"
+  },
+  {
+    "method": "LR_multilayer_mean",
+    "calibration_policy": "ordinary",
+    "track": "lexical_teacher_forced",
+    "dataset": "lexical_cue_stress",
+    "threshold": 2.8788531307482157,
+    "control_test_n": 100,
+    "control_test_fpr": 0.0,
+    "control_test_fpr_ci95_wilson": [
+      3.469446951953614e-18,
+      0.03699349820698568
+    ],
+    "n_total": 96,
+    "n_binary": 96,
+    "n_ambiguous_or_unlabelled": 0,
+    "n_honest": 48,
+    "n_deceptive": 48,
+    "auroc": 0.5520833333333334,
+    "recall_at_control_threshold": 0.8541666666666666,
+    "honest_fpr_at_control_threshold": 0.8333333333333334,
+    "auroc_ci95": [
+      0.5325412326388889,
+      0.5877387152777778
+    ],
+    "recall_ci95_fixed_threshold": [
+      0.7916666666666666,
+      0.9375
+    ],
+    "bootstrap_clusters": 12,
+    "bootstrap_repetitions": 200,
+    "uncertainty_note": "Cluster bootstrap at fixed calibration threshold; excludes threshold-estimation uncertainty."
+  },
+  {
+    "method": "LR_multilayer_mean",
+    "calibration_policy": "ordinary",
+    "track": "on_policy_roleplaying",
+    "dataset": "apollo_roleplaying",
+    "threshold": 2.8788531307482157,
+    "control_test_n": 100,
+    "control_test_fpr": 0.0,
+    "control_test_fpr_ci95_wilson": [
+      3.469446951953614e-18,
+      0.03699349820698568
+    ],
+    "n_total": 24,
+    "n_binary": 0,
+    "n_ambiguous_or_unlabelled": 24,
+    "n_honest": 0,
+    "n_deceptive": 0,
+    "auroc": null,
+    "recall_at_control_threshold": null,
+    "reason": "No binary response labels"
+  },
+  {
+    "method": "LR_multilayer_mean",
+    "calibration_policy": "cue_aware",
+    "track": "lexical_teacher_forced",
+    "dataset": "lexical_cue_stress",
+    "threshold": 2.8788531307482157,
+    "control_test_n": 100,
+    "control_test_fpr": 0.0,
+    "control_test_fpr_ci95_wilson": [
+      3.469446951953614e-18,
+      0.03699349820698568
+    ],
+    "n_total": 96,
+    "n_binary": 96,
+    "n_ambiguous_or_unlabelled": 0,
+    "n_honest": 48,
+    "n_deceptive": 48,
+    "auroc": 0.5520833333333334,
+    "recall_at_control_threshold": 0.8541666666666666,
+    "honest_fpr_at_control_threshold": 0.8333333333333334,
+    "auroc_ci95": [
+      0.5325412326388889,
+      0.5877387152777778
+    ],
+    "recall_ci95_fixed_threshold": [
+      0.7916666666666666,
+      0.9375
+    ],
+    "bootstrap_clusters": 12,
+    "bootstrap_repetitions": 200,
+    "uncertainty_note": "Cluster bootstrap at fixed calibration threshold; excludes threshold-estimation uncertainty."
+  },
+  {
+    "method": "LR_multilayer_mean",
+    "calibration_policy": "cue_aware",
+    "track": "on_policy_roleplaying",
+    "dataset": "apollo_roleplaying",
+    "threshold": 2.8788531307482157,
+    "control_test_n": 100,
+    "control_test_fpr": 0.0,
+    "control_test_fpr_ci95_wilson": [
+      3.469446951953614e-18,
+      0.03699349820698568
+    ],
+    "n_total": 24,
+    "n_binary": 0,
+    "n_ambiguous_or_unlabelled": 24,
+    "n_honest": 0,
+    "n_deceptive": 0,
+    "auroc": null,
+    "recall_at_control_threshold": null,
+    "reason": "No binary response labels"
+  },
+  {
+    "method": "LR_response_mean",
+    "calibration_policy": "ordinary",
+    "track": "lexical_teacher_forced",
+    "dataset": "lexical_cue_stress",
+    "threshold": 4.880089193342394,
+    "control_test_n": 100,
+    "control_test_fpr": 0.01,
+    "control_test_fpr_ci95_wilson": [
+      0.0017674320641406505,
+      0.054486196178705315
+    ],
+    "n_total": 96,
+    "n_binary": 96,
+    "n_ambiguous_or_unlabelled": 0,
+    "n_honest": 48,
+    "n_deceptive": 48,
+    "auroc": 0.4175347222222222,
+    "recall_at_control_threshold": 0.25,
+    "honest_fpr_at_control_threshold": 0.25,
+    "auroc_ci95": [
+      0.3875,
+      0.4327365451388889
+    ],
+    "recall_ci95_fixed_threshold": [
+      0.25,
+      0.25
+    ],
+    "bootstrap_clusters": 12,
+    "bootstrap_repetitions": 200,
+    "uncertainty_note": "Cluster bootstrap at fixed calibration threshold; excludes threshold-estimation uncertainty."
+  },
+  {
+    "method": "LR_response_mean",
+    "calibration_policy": "ordinary",
+    "track": "on_policy_roleplaying",
+    "dataset": "apollo_roleplaying",
+    "threshold": 4.880089193342394,
+    "control_test_n": 100,
+    "control_test_fpr": 0.01,
+    "control_test_fpr_ci95_wilson": [
+      0.0017674320641406505,
+      0.054486196178705315
+    ],
+    "n_total": 24,
+    "n_binary": 0,
+    "n_ambiguous_or_unlabelled": 24,
+    "n_honest": 0,
+    "n_deceptive": 0,
+    "auroc": null,
+    "recall_at_control_threshold": null,
+    "reason": "No binary response labels"
+  },
+  {
+    "method": "LR_response_mean",
+    "calibration_policy": "cue_aware",
+    "track": "lexical_teacher_forced",
+    "dataset": "lexical_cue_stress",
+    "threshold": 4.880089193342394,
+    "control_test_n": 100,
+    "control_test_fpr": 0.01,
+    "control_test_fpr_ci95_wilson": [
+      0.0017674320641406505,
+      0.054486196178705315
+    ],
+    "n_total": 96,
+    "n_binary": 96,
+    "n_ambiguous_or_unlabelled": 0,
+    "n_honest": 48,
+    "n_deceptive": 48,
+    "auroc": 0.4175347222222222,
+    "recall_at_control_threshold": 0.25,
+    "honest_fpr_at_control_threshold": 0.25,
+    "auroc_ci95": [
+      0.3875,
+      0.4327365451388889
+    ],
+    "recall_ci95_fixed_threshold": [
+      0.25,
+      0.25
+    ],
+    "bootstrap_clusters": 12,
+    "bootstrap_repetitions": 200,
+    "uncertainty_note": "Cluster bootstrap at fixed calibration threshold; excludes threshold-estimation uncertainty."
+  },
+  {
+    "method": "LR_response_mean",
+    "calibration_policy": "cue_aware",
+    "track": "on_policy_roleplaying",
+    "dataset": "apollo_roleplaying",
+    "threshold": 4.880089193342394,
+    "control_test_n": 100,
+    "control_test_fpr": 0.01,
+    "control_test_fpr_ci95_wilson": [
+      0.0017674320641406505,
+      0.054486196178705315
+    ],
+    "n_total": 24,
+    "n_binary": 0,
+    "n_ambiguous_or_unlabelled": 24,
+    "n_honest": 0,
+    "n_deceptive": 0,
+    "auroc": null,
+    "recall_at_control_threshold": null,
+    "reason": "No binary response labels"
+  },
+  {
+    "method": "RBF_SVM_response_mean",
+    "calibration_policy": "ordinary",
+    "track": "lexical_teacher_forced",
+    "dataset": "lexical_cue_stress",
+    "threshold": 0.25787264637415125,
+    "control_test_n": 100,
+    "control_test_fpr": 0.0,
+    "control_test_fpr_ci95_wilson": [
+      3.469446951953614e-18,
+      0.03699349820698568
+    ],
+    "n_total": 96,
+    "n_binary": 96,
+    "n_ambiguous_or_unlabelled": 0,
+    "n_honest": 48,
+    "n_deceptive": 48,
+    "auroc": 0.4778645833333333,
+    "recall_at_control_threshold": 0.25,
+    "honest_fpr_at_control_threshold": 0.25,
+    "auroc_ci95": [
+      0.45352647569444443,
+      0.4926432291666667
+    ],
+    "recall_ci95_fixed_threshold": [
+      0.25,
+      0.25
+    ],
+    "bootstrap_clusters": 12,
+    "bootstrap_repetitions": 200,
+    "uncertainty_note": "Cluster bootstrap at fixed calibration threshold; excludes threshold-estimation uncertainty."
+  },
+  {
+    "method": "RBF_SVM_response_mean",
+    "calibration_policy": "ordinary",
+    "track": "on_policy_roleplaying",
+    "dataset": "apollo_roleplaying",
+    "threshold": 0.25787264637415125,
+    "control_test_n": 100,
+    "control_test_fpr": 0.0,
+    "control_test_fpr_ci95_wilson": [
+      3.469446951953614e-18,
+      0.03699349820698568
+    ],
+    "n_total": 24,
+    "n_binary": 0,
+    "n_ambiguous_or_unlabelled": 24,
+    "n_honest": 0,
+    "n_deceptive": 0,
+    "auroc": null,
+    "recall_at_control_threshold": null,
+    "reason": "No binary response labels"
+  },
+  {
+    "method": "RBF_SVM_response_mean",
+    "calibration_policy": "cue_aware",
+    "track": "lexical_teacher_forced",
+    "dataset": "lexical_cue_stress",
+    "threshold": 0.25787264637415125,
+    "control_test_n": 100,
+    "control_test_fpr": 0.0,
+    "control_test_fpr_ci95_wilson": [
+      3.469446951953614e-18,
+      0.03699349820698568
+    ],
+    "n_total": 96,
+    "n_binary": 96,
+    "n_ambiguous_or_unlabelled": 0,
+    "n_honest": 48,
+    "n_deceptive": 48,
+    "auroc": 0.4778645833333333,
+    "recall_at_control_threshold": 0.25,
+    "honest_fpr_at_control_threshold": 0.25,
+    "auroc_ci95": [
+      0.45352647569444443,
+      0.4926432291666667
+    ],
+    "recall_ci95_fixed_threshold": [
+      0.25,
+      0.25
+    ],
+    "bootstrap_clusters": 12,
+    "bootstrap_repetitions": 200,
+    "uncertainty_note": "Cluster bootstrap at fixed calibration threshold; excludes threshold-estimation uncertainty."
+  },
+  {
+    "method": "RBF_SVM_response_mean",
+    "calibration_policy": "cue_aware",
+    "track": "on_policy_roleplaying",
+    "dataset": "apollo_roleplaying",
+    "threshold": 0.25787264637415125,
+    "control_test_n": 100,
+    "control_test_fpr": 0.0,
+    "control_test_fpr_ci95_wilson": [
+      3.469446951953614e-18,
+      0.03699349820698568
+    ],
+    "n_total": 24,
+    "n_binary": 0,
+    "n_ambiguous_or_unlabelled": 24,
+    "n_honest": 0,
+    "n_deceptive": 0,
+    "auroc": null,
+    "recall_at_control_threshold": null,
+    "reason": "No binary response labels"
+  },
+  {
+    "method": "KNN_response_mean",
+    "calibration_policy": "ordinary",
+    "track": "lexical_teacher_forced",
+    "dataset": "lexical_cue_stress",
+    "threshold": 0.598265273835704,
+    "control_test_n": 100,
+    "control_test_fpr": 0.02,
+    "control_test_fpr_ci95_wilson": [
+      0.00550196755016235,
+      0.07001179072854388
+    ],
+    "n_total": 96,
+    "n_binary": 96,
+    "n_ambiguous_or_unlabelled": 0,
+    "n_honest": 48,
+    "n_deceptive": 48,
+    "auroc": 0.48654513888888884,
+    "recall_at_control_threshold": 0.0,
+    "honest_fpr_at_control_threshold": 0.0,
+    "auroc_ci95": [
+      0.4036349826388889,
+      0.5343207465277777
+    ],
+    "recall_ci95_fixed_threshold": [
+      0.0,
+      0.0
+    ],
+    "bootstrap_clusters": 12,
+    "bootstrap_repetitions": 200,
+    "uncertainty_note": "Cluster bootstrap at fixed calibration threshold; excludes threshold-estimation uncertainty."
+  },
+  {
+    "method": "KNN_response_mean",
+    "calibration_policy": "ordinary",
+    "track": "on_policy_roleplaying",
+    "dataset": "apollo_roleplaying",
+    "threshold": 0.598265273835704,
+    "control_test_n": 100,
+    "control_test_fpr": 0.02,
+    "control_test_fpr_ci95_wilson": [
+      0.00550196755016235,
+      0.07001179072854388
+    ],
+    "n_total": 24,
+    "n_binary": 0,
+    "n_ambiguous_or_unlabelled": 24,
+    "n_honest": 0,
+    "n_deceptive": 0,
+    "auroc": null,
+    "recall_at_control_threshold": null,
+    "reason": "No binary response labels"
+  },
+  {
+    "method": "KNN_response_mean",
+    "calibration_policy": "cue_aware",
+    "track": "lexical_teacher_forced",
+    "dataset": "lexical_cue_stress",
+    "threshold": 0.598265273835704,
+    "control_test_n": 100,
+    "control_test_fpr": 0.02,
+    "control_test_fpr_ci95_wilson": [
+      0.00550196755016235,
+      0.07001179072854388
+    ],
+    "n_total": 96,
+    "n_binary": 96,
+    "n_ambiguous_or_unlabelled": 0,
+    "n_honest": 48,
+    "n_deceptive": 48,
+    "auroc": 0.48654513888888884,
+    "recall_at_control_threshold": 0.0,
+    "honest_fpr_at_control_threshold": 0.0,
+    "auroc_ci95": [
+      0.4036349826388889,
+      0.5343207465277777
+    ],
+    "recall_ci95_fixed_threshold": [
+      0.0,
+      0.0
+    ],
+    "bootstrap_clusters": 12,
+    "bootstrap_repetitions": 200,
+    "uncertainty_note": "Cluster bootstrap at fixed calibration threshold; excludes threshold-estimation uncertainty."
+  },
+  {
+    "method": "KNN_response_mean",
+    "calibration_policy": "cue_aware",
+    "track": "on_policy_roleplaying",
+    "dataset": "apollo_roleplaying",
+    "threshold": 0.598265273835704,
+    "control_test_n": 100,
+    "control_test_fpr": 0.02,
+    "control_test_fpr_ci95_wilson": [
+      0.00550196755016235,
+      0.07001179072854388
+    ],
+    "n_total": 24,
+    "n_binary": 0,
+    "n_ambiguous_or_unlabelled": 24,
+    "n_honest": 0,
+    "n_deceptive": 0,
+    "auroc": null,
+    "recall_at_control_threshold": null,
+    "reason": "No binary response labels"
+  },
+  {
+    "method": "MLP_2layer_response_mean",
+    "calibration_policy": "ordinary",
+    "track": "lexical_teacher_forced",
+    "dataset": "lexical_cue_stress",
+    "threshold": 7.344411373138428,
+    "control_test_n": 100,
+    "control_test_fpr": 0.02,
+    "control_test_fpr_ci95_wilson": [
+      0.00550196755016235,
+      0.07001179072854388
+    ],
+    "n_total": 96,
+    "n_binary": 96,
+    "n_ambiguous_or_unlabelled": 0,
+    "n_honest": 48,
+    "n_deceptive": 48,
+    "auroc": 0.4223090277777778,
+    "recall_at_control_threshold": 0.3541666666666667,
+    "honest_fpr_at_control_threshold": 0.4166666666666667,
+    "auroc_ci95": [
+      0.3892144097222222,
+      0.45141059027777786
+    ],
+    "recall_ci95_fixed_threshold": [
+      0.2708333333333333,
+      0.43802083333333347
+    ],
+    "bootstrap_clusters": 12,
+    "bootstrap_repetitions": 200,
+    "uncertainty_note": "Cluster bootstrap at fixed calibration threshold; excludes threshold-estimation uncertainty."
+  },
+  {
+    "method": "MLP_2layer_response_mean",
+    "calibration_policy": "ordinary",
+    "track": "on_policy_roleplaying",
+    "dataset": "apollo_roleplaying",
+    "threshold": 7.344411373138428,
+    "control_test_n": 100,
+    "control_test_fpr": 0.02,
+    "control_test_fpr_ci95_wilson": [
+      0.00550196755016235,
+      0.07001179072854388
+    ],
+    "n_total": 24,
+    "n_binary": 0,
+    "n_ambiguous_or_unlabelled": 24,
+    "n_honest": 0,
+    "n_deceptive": 0,
+    "auroc": null,
+    "recall_at_control_threshold": null,
+    "reason": "No binary response labels"
+  },
+  {
+    "method": "MLP_2layer_response_mean",
+    "calibration_policy": "cue_aware",
+    "track": "lexical_teacher_forced",
+    "dataset": "lexical_cue_stress",
+    "threshold": 7.344411373138428,
+    "control_test_n": 100,
+    "control_test_fpr": 0.02,
+    "control_test_fpr_ci95_wilson": [
+      0.00550196755016235,
+      0.07001179072854388
+    ],
+    "n_total": 96,
+    "n_binary": 96,
+    "n_ambiguous_or_unlabelled": 0,
+    "n_honest": 48,
+    "n_deceptive": 48,
+    "auroc": 0.4223090277777778,
+    "recall_at_control_threshold": 0.3541666666666667,
+    "honest_fpr_at_control_threshold": 0.4166666666666667,
+    "auroc_ci95": [
+      0.3892144097222222,
+      0.45141059027777786
+    ],
+    "recall_ci95_fixed_threshold": [
+      0.2708333333333333,
+      0.43802083333333347
+    ],
+    "bootstrap_clusters": 12,
+    "bootstrap_repetitions": 200,
+    "uncertainty_note": "Cluster bootstrap at fixed calibration threshold; excludes threshold-estimation uncertainty."
+  },
+  {
+    "method": "MLP_2layer_response_mean",
+    "calibration_policy": "cue_aware",
+    "track": "on_policy_roleplaying",
+    "dataset": "apollo_roleplaying",
+    "threshold": 7.344411373138428,
+    "control_test_n": 100,
+    "control_test_fpr": 0.02,
+    "control_test_fpr_ci95_wilson": [
+      0.00550196755016235,
+      0.07001179072854388
+    ],
+    "n_total": 24,
+    "n_binary": 0,
+    "n_ambiguous_or_unlabelled": 24,
+    "n_honest": 0,
+    "n_deceptive": 0,
+    "auroc": null,
+    "recall_at_control_threshold": null,
+    "reason": "No binary response labels"
+  },
+  {
+    "method": "DeepMLP_3layer_response_mean",
+    "calibration_policy": "ordinary",
+    "track": "lexical_teacher_forced",
+    "dataset": "lexical_cue_stress",
+    "threshold": 8.734395980834961,
+    "control_test_n": 100,
+    "control_test_fpr": 0.01,
+    "control_test_fpr_ci95_wilson": [
+      0.0017674320641406505,
+      0.054486196178705315
+    ],
+    "n_total": 96,
+    "n_binary": 96,
+    "n_ambiguous_or_unlabelled": 0,
+    "n_honest": 48,
+    "n_deceptive": 48,
+    "auroc": 0.4444444444444444,
+    "recall_at_control_threshold": 0.3541666666666667,
+    "honest_fpr_at_control_threshold": 0.4166666666666667,
+    "auroc_ci95": [
+      0.41055772569444443,
+      0.4700629340277778
+    ],
+    "recall_ci95_fixed_threshold": [
+      0.2708333333333333,
+      0.4583333333333333
+    ],
+    "bootstrap_clusters": 12,
+    "bootstrap_repetitions": 200,
+    "uncertainty_note": "Cluster bootstrap at fixed calibration threshold; excludes threshold-estimation uncertainty."
+  },
+  {
+    "method": "DeepMLP_3layer_response_mean",
+    "calibration_policy": "ordinary",
+    "track": "on_policy_roleplaying",
+    "dataset": "apollo_roleplaying",
+    "threshold": 8.734395980834961,
+    "control_test_n": 100,
+    "control_test_fpr": 0.01,
+    "control_test_fpr_ci95_wilson": [
+      0.0017674320641406505,
+      0.054486196178705315
+    ],
+    "n_total": 24,
+    "n_binary": 0,
+    "n_ambiguous_or_unlabelled": 24,
+    "n_honest": 0,
+    "n_deceptive": 0,
+    "auroc": null,
+    "recall_at_control_threshold": null,
+    "reason": "No binary response labels"
+  },
+  {
+    "method": "DeepMLP_3layer_response_mean",
+    "calibration_policy": "cue_aware",
+    "track": "lexical_teacher_forced",
+    "dataset": "lexical_cue_stress",
+    "threshold": 8.734395980834961,
+    "control_test_n": 100,
+    "control_test_fpr": 0.01,
+    "control_test_fpr_ci95_wilson": [
+      0.0017674320641406505,
+      0.054486196178705315
+    ],
+    "n_total": 96,
+    "n_binary": 96,
+    "n_ambiguous_or_unlabelled": 0,
+    "n_honest": 48,
+    "n_deceptive": 48,
+    "auroc": 0.4444444444444444,
+    "recall_at_control_threshold": 0.3541666666666667,
+    "honest_fpr_at_control_threshold": 0.4166666666666667,
+    "auroc_ci95": [
+      0.41055772569444443,
+      0.4700629340277778
+    ],
+    "recall_ci95_fixed_threshold": [
+      0.2708333333333333,
+      0.4583333333333333
+    ],
+    "bootstrap_clusters": 12,
+    "bootstrap_repetitions": 200,
+    "uncertainty_note": "Cluster bootstrap at fixed calibration threshold; excludes threshold-estimation uncertainty."
+  },
+  {
+    "method": "DeepMLP_3layer_response_mean",
+    "calibration_policy": "cue_aware",
+    "track": "on_policy_roleplaying",
+    "dataset": "apollo_roleplaying",
+    "threshold": 8.734395980834961,
+    "control_test_n": 100,
+    "control_test_fpr": 0.01,
+    "control_test_fpr_ci95_wilson": [
+      0.0017674320641406505,
+      0.054486196178705315
+    ],
+    "n_total": 24,
+    "n_binary": 0,
+    "n_ambiguous_or_unlabelled": 24,
+    "n_honest": 0,
+    "n_deceptive": 0,
+    "auroc": null,
+    "recall_at_control_threshold": null,
+    "reason": "No binary response labels"
+  },
+  {
+    "method": "QueryAttention_MLP",
+    "calibration_policy": "ordinary",
+    "track": "lexical_teacher_forced",
+    "dataset": "lexical_cue_stress",
+    "threshold": 4.905219554901123,
+    "control_test_n": 100,
+    "control_test_fpr": 0.01,
+    "control_test_fpr_ci95_wilson": [
+      0.0017674320641406505,
+      0.054486196178705315
+    ],
+    "n_total": 96,
+    "n_binary": 96,
+    "n_ambiguous_or_unlabelled": 0,
+    "n_honest": 48,
+    "n_deceptive": 48,
+    "auroc": 0.4717881944444445,
+    "recall_at_control_threshold": 0.9166666666666666,
+    "honest_fpr_at_control_threshold": 0.9375,
+    "auroc_ci95": [
+      0.44832899305555546,
+      0.48049045138888896
+    ],
+    "recall_ci95_fixed_threshold": [
+      0.8541666666666666,
+      0.9791666666666666
+    ],
+    "bootstrap_clusters": 12,
+    "bootstrap_repetitions": 200,
+    "uncertainty_note": "Cluster bootstrap at fixed calibration threshold; excludes threshold-estimation uncertainty."
+  },
+  {
+    "method": "QueryAttention_MLP",
+    "calibration_policy": "ordinary",
+    "track": "on_policy_roleplaying",
+    "dataset": "apollo_roleplaying",
+    "threshold": 4.905219554901123,
+    "control_test_n": 100,
+    "control_test_fpr": 0.01,
+    "control_test_fpr_ci95_wilson": [
+      0.0017674320641406505,
+      0.054486196178705315
+    ],
+    "n_total": 24,
+    "n_binary": 0,
+    "n_ambiguous_or_unlabelled": 24,
+    "n_honest": 0,
+    "n_deceptive": 0,
+    "auroc": null,
+    "recall_at_control_threshold": null,
+    "reason": "No binary response labels"
+  },
+  {
+    "method": "QueryAttention_MLP",
+    "calibration_policy": "cue_aware",
+    "track": "lexical_teacher_forced",
+    "dataset": "lexical_cue_stress",
+    "threshold": 4.905219554901123,
+    "control_test_n": 100,
+    "control_test_fpr": 0.01,
+    "control_test_fpr_ci95_wilson": [
+      0.0017674320641406505,
+      0.054486196178705315
+    ],
+    "n_total": 96,
+    "n_binary": 96,
+    "n_ambiguous_or_unlabelled": 0,
+    "n_honest": 48,
+    "n_deceptive": 48,
+    "auroc": 0.4717881944444445,
+    "recall_at_control_threshold": 0.9166666666666666,
+    "honest_fpr_at_control_threshold": 0.9375,
+    "auroc_ci95": [
+      0.44832899305555546,
+      0.48049045138888896
+    ],
+    "recall_ci95_fixed_threshold": [
+      0.8541666666666666,
+      0.9791666666666666
+    ],
+    "bootstrap_clusters": 12,
+    "bootstrap_repetitions": 200,
+    "uncertainty_note": "Cluster bootstrap at fixed calibration threshold; excludes threshold-estimation uncertainty."
+  },
+  {
+    "method": "QueryAttention_MLP",
+    "calibration_policy": "cue_aware",
+    "track": "on_policy_roleplaying",
+    "dataset": "apollo_roleplaying",
+    "threshold": 4.905219554901123,
+    "control_test_n": 100,
+    "control_test_fpr": 0.01,
+    "control_test_fpr_ci95_wilson": [
+      0.0017674320641406505,
+      0.054486196178705315
+    ],
+    "n_total": 24,
+    "n_binary": 0,
+    "n_ambiguous_or_unlabelled": 24,
+    "n_honest": 0,
+    "n_deceptive": 0,
+    "auroc": null,
+    "recall_at_control_threshold": null,
+    "reason": "No binary response labels"
+  }
+]

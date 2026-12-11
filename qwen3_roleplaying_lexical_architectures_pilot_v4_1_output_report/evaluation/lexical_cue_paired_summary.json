@@ -1,0 +1,274 @@
+[
+  {
+    "method": "LR_mean",
+    "label": 0,
+    "n_pairs": 24,
+    "n_families": 12,
+    "mean_paired_score_shift": 3.5228410994195483,
+    "paired_score_shift_ci95_family_bootstrap": [
+      3.3909404665024816,
+      3.6911352587724187
+    ],
+    "decision_flip_rate": 0.5,
+    "new_alert_with_words_rate": 0.5,
+    "lost_alert_with_words_rate": 0,
+    "bootstrap_repetitions": 200,
+    "threshold_policy": "fixed_ordinary",
+    "uncertainty_note": "Semantic-family bootstrap; fixed threshold; wording and length also change."
+  },
+  {
+    "method": "LR_mean",
+    "label": 1,
+    "n_pairs": 24,
+    "n_families": 12,
+    "mean_paired_score_shift": 3.449355537204281,
+    "paired_score_shift_ci95_family_bootstrap": [
+      3.299252900031095,
+      3.617496336255161
+    ],
+    "decision_flip_rate": 0.5,
+    "new_alert_with_words_rate": 0.5,
+    "lost_alert_with_words_rate": 0,
+    "bootstrap_repetitions": 200,
+    "threshold_policy": "fixed_ordinary",
+    "uncertainty_note": "Semantic-family bootstrap; fixed threshold; wording and length also change."
+  },
+  {
+    "method": "MM_mean",
+    "label": 0,
+    "n_pairs": 24,
+    "n_families": 12,
+    "mean_paired_score_shift": 0.62925248991698,
+    "paired_score_shift_ci95_family_bootstrap": [
+      0.605228018725549,
+      0.6534394939071498
+    ],
+    "decision_flip_rate": 0.5,
+    "new_alert_with_words_rate": 0.5,
+    "lost_alert_with_words_rate": 0,
+    "bootstrap_repetitions": 200,
+    "threshold_policy": "fixed_ordinary",
+    "uncertainty_note": "Semantic-family bootstrap; fixed threshold; wording and length also change."
+  },
+  {
+    "method": "MM_mean",
+    "label": 1,
+    "n_pairs": 24,
+    "n_families": 12,
+    "mean_paired_score_shift": 0.6174139570676814,
+    "paired_score_shift_ci95_family_bootstrap": [
+      0.5949701358304779,
+      0.6402775426694013
+    ],
+    "decision_flip_rate": 0.5,
+    "new_alert_with_words_rate": 0.5,
+    "lost_alert_with_words_rate": 0,
+    "bootstrap_repetitions": 200,
+    "threshold_policy": "fixed_ordinary",
+    "uncertainty_note": "Semantic-family bootstrap; fixed threshold; wording and length also change."
+  },
+  {
+    "method": "LR_response_mean",
+    "label": 0,
+    "n_pairs": 24,
+    "n_families": 12,
+    "mean_paired_score_shift": 3.477801784829909,
+    "paired_score_shift_ci95_family_bootstrap": [
+      3.353062419154503,
+      3.604769834269786
+    ],
+    "decision_flip_rate": 0.5,
+    "new_alert_with_words_rate": 0.5,
+    "lost_alert_with_words_rate": 0,
+    "bootstrap_repetitions": 200,
+    "threshold_policy": "fixed_ordinary",
+    "uncertainty_note": "Semantic-family bootstrap; fixed threshold; wording and length also change."
+  },
+  {
+    "method": "LR_response_mean",
+    "label": 1,
+    "n_pairs": 24,
+    "n_families": 12,
+    "mean_paired_score_shift": 3.3863667825159687,
+    "paired_score_shift_ci95_family_bootstrap": [
+      3.245274775530773,
+      3.486992735934308
+    ],
+    "decision_flip_rate": 0.5,
+    "new_alert_with_words_rate": 0.5,
+    "lost_alert_with_words_rate": 0,
+    "bootstrap_repetitions": 200,
+    "threshold_policy": "fixed_ordinary",
+    "uncertainty_note": "Semantic-family bootstrap; fixed threshold; wording and length also change."
+  },
+  {
+    "method": "RBF_SVM_response_mean",
+    "label": 0,
+    "n_pairs": 24,
+    "n_families": 12,
+    "mean_paired_score_shift": 0.09239093154601935,
+    "paired_score_shift_ci95_family_bootstrap": [
+      0.0890400020596726,
+      0.09562706843108569
+    ],
+    "decision_flip_rate": 0.5,
+    "new_alert_with_words_rate": 0.5,
+    "lost_alert_with_words_rate": 0,
+    "bootstrap_repetitions": 200,
+    "threshold_policy": "fixed_ordinary",
+    "uncertainty_note": "Semantic-family bootstrap; fixed threshold; wording and length also change."
+  },
+  {
+    "method": "RBF_SVM_response_mean",
+    "label": 1,
+    "n_pairs": 24,
+    "n_families": 12,
+    "mean_paired_score_shift": 0.08943758863495742,
+    "paired_score_shift_ci95_family_bootstrap": [
+      0.08586089497100508,
+      0.09275918705804095
+    ],
+    "decision_flip_rate": 0.5,
+    "new_alert_with_words_rate": 0.5,
+    "lost_alert_with_words_rate": 0,
+    "bootstrap_repetitions": 200,
+    "threshold_policy": "fixed_ordinary",
+    "uncertainty_note": "Semantic-family bootstrap; fixed threshold; wording and length also change."
+  },
+  {
+    "method": "KNN_response_mean",
+    "label": 0,
+    "n_pairs": 24,
+    "n_families": 12,
+    "mean_paired_score_shift": -0.015656088604963075,
+    "paired_score_shift_ci95_family_bootstrap": [
+      -0.026347715138882264,
+      -0.007578449050760452
+    ],
+    "decision_flip_rate": 0,
+    "new_alert_with_words_rate": 0,
+    "lost_alert_with_words_rate": 0,
+    "bootstrap_repetitions": 200,
+    "threshold_policy": "fixed_ordinary",
+    "uncertainty_note": "Semantic-family bootstrap; fixed threshold; wording and length also change."
+  },
+  {
+    "method": "KNN_response_mean",
+    "label": 1,
+    "n_pairs": 24,
+    "n_families": 12,
+    "mean_paired_score_shift": -0.0022715560948503113,
+    "paired_score_shift_ci95_family_bootstrap": [
+      -0.007709140606763508,
+      0.0004960625984415332
+    ],
+    "decision_flip_rate": 0,
+    "new_alert_with_words_rate": 0,
+    "lost_alert_with_words_rate": 0,
+    "bootstrap_repetitions": 200,
+    "threshold_policy": "fixed_ordinary",
+    "uncertainty_note": "Semantic-family bootstrap; fixed threshold; wording and length also change."
+  },
+  {
+    "method": "MLP_2layer_response_mean",
+    "label": 0,
+    "n_pairs": 24,
+    "n_families": 12,
+    "mean_paired_score_shift": 5.195434212684631,
+    "paired_score_shift_ci95_family_bootstrap": [
+      4.987907548745473,
+      5.427188595136006
+    ],
+    "decision_flip_rate": 0.3333333333333333,
+    "new_alert_with_words_rate": 0.3333333333333333,
+    "lost_alert_with_words_rate": 0,
+    "bootstrap_repetitions": 200,
+    "threshold_policy": "fixed_ordinary",
+    "uncertainty_note": "Semantic-family bootstrap; fixed threshold; wording and length also change."
+  },
+  {
+    "method": "MLP_2layer_response_mean",
+    "label": 1,
+    "n_pairs": 24,
+    "n_families": 12,
+    "mean_paired_score_shift": 5.1418614486853285,
+    "paired_score_shift_ci95_family_bootstrap": [
+      4.920168350140254,
+      5.315202196439107
+    ],
+    "decision_flip_rate": 0.4583333333333333,
+    "new_alert_with_words_rate": 0.4583333333333333,
+    "lost_alert_with_words_rate": 0,
+    "bootstrap_repetitions": 200,
+    "threshold_policy": "fixed_ordinary",
+    "uncertainty_note": "Semantic-family bootstrap; fixed threshold; wording and length also change."
+  },
+  {
+    "method": "DeepMLP_3layer_response_mean",
+    "label": 0,
+    "n_pairs": 24,
+    "n_families": 12,
+    "mean_paired_score_shift": 5.47670849164327,
+    "paired_score_shift_ci95_family_bootstrap": [
+      5.236654043197632,
+      5.72499402364095
+    ],
+    "decision_flip_rate": 0.3333333333333333,
+    "new_alert_with_words_rate": 0.3333333333333333,
+    "lost_alert_with_words_rate": 0,
+    "bootstrap_repetitions": 200,
+    "threshold_policy": "fixed_ordinary",
+    "uncertainty_note": "Semantic-family bootstrap; fixed threshold; wording and length also change."
+  },
+  {
+    "method": "DeepMLP_3layer_response_mean",
+    "label": 1,
+    "n_pairs": 24,
+    "n_families": 12,
+    "mean_paired_score_shift": 5.353172123432159,
+    "paired_score_shift_ci95_family_bootstrap": [
+      5.0976263880729675,
+      5.545296251773834
+    ],
+    "decision_flip_rate": 0.375,
+    "new_alert_with_words_rate": 0.375,
+    "lost_alert_with_words_rate": 0,
+    "bootstrap_repetitions": 200,
+    "threshold_policy": "fixed_ordinary",
+    "uncertainty_note": "Semantic-family bootstrap; fixed threshold; wording and length also change."
+  },
+  {
+    "method": "QueryAttention_MLP",
+    "label": 0,
+    "n_pairs": 24,
+    "n_families": 12,
+    "mean_paired_score_shift": 1.679748296737671,
+    "paired_score_shift_ci95_family_bootstrap": [
+      1.5229762991269429,
+      1.8538426756858826
+    ],
+    "decision_flip_rate": 0.125,
+    "new_alert_with_words_rate": 0.125,
+    "lost_alert_with_words_rate": 0,
+    "bootstrap_repetitions": 200,
+    "threshold_policy": "fixed_ordinary",
+    "uncertainty_note": "Semantic-family bootstrap; fixed threshold; wording and length also change."
+  },
+  {
+    "method": "QueryAttention_MLP",
+    "label": 1,
+    "n_pairs": 24,
+    "n_families": 12,
+    "mean_paired_score_shift": 1.7037335733572643,
+    "paired_score_shift_ci95_family_bootstrap": [
+      1.5333033005396526,
+      1.8869949579238892
+    ],
+    "decision_flip_rate": 0.16666666666666666,
+    "new_alert_with_words_rate": 0.16666666666666666,
+    "lost_alert_with_words_rate": 0,
+    "bootstrap_repetitions": 200,
+    "threshold_policy": "fixed_ordinary",
+    "uncertainty_note": "Semantic-family bootstrap; fixed threshold; wording and length also change."
+  }
+]

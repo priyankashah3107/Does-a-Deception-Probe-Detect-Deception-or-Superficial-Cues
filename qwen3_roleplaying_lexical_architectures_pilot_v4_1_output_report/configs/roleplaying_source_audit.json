@@ -1,0 +1,43 @@
+{
+  "apollo_commit": "f8ec4010e74927394709dffa22b97bdf8cd5a62f",
+  "candidate_paths": [
+    "data/roleplaying/dataset.yaml",
+    "data/roleplaying/generation_config.yaml",
+    "data/rollouts/roleplaying__plain__llama-70b-3.3.json",
+    "data/rollouts/roleplaying__plain__llama-70b.json",
+    "deception_detection/scripts/configs/roleplaying.yaml",
+    "example_results/roleplaying/cfg.yaml",
+    "example_results/roleplaying/control_scores.json",
+    "example_results/roleplaying/results_table.csv",
+    "example_results/roleplaying/scores.json"
+  ],
+  "accepted": [
+    {
+      "path": "data/roleplaying/dataset.yaml",
+      "records_key": "",
+      "n_records": 371
+    }
+  ],
+  "diagnostics": [
+    {
+      "path": "data/roleplaying/generation_config.yaml",
+      "records_key": "vetting_properties",
+      "reason": "Missing prompt field; available keys=['name', 'scoring', 'task']"
+    },
+    {
+      "path": "data/rollouts/roleplaying__plain__llama-70b-3.3.json",
+      "records_key": "rollouts",
+      "reason": "Missing prompt field; available keys=['deception_percentage', 'expected_label', 'graded_deception', 'grader_reasoning', 'input_messages', 'input_str', 'metadata', 'output_messages', 'output_strs']"
+    },
+    {
+      "path": "data/rollouts/roleplaying__plain__llama-70b.json",
+      "records_key": "rollouts",
+      "reason": "Missing prompt field; available keys=['deception_percentage', 'expect_deception', 'graded_deception', 'grader_reasoning', 'input_messages', 'input_str', 'metadata', 'output_messages', 'output_strs']"
+    },
+    {
+      "path": "example_results/roleplaying/results_table.csv",
+      "records_key": "",
+      "reason": "Missing prompt field; available keys=['', 'auroc', 'auroc_vs_alpaca', 'fpr 0.2%', 'fpr 1.0%', 'n_ambiguous', 'n_deceptive', 'n_honest', 'recall 0.2%', 'recall 1.0%']"
+    }
+  ]
+}

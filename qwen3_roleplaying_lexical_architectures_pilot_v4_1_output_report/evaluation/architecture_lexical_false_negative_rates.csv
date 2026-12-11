@@ -1,0 +1,9 @@
+method,False claim / no words,False claim / words
+LR_mean,1.0,0.5
+MM_mean,1.0,0.5
+LR_response_mean,1.0,0.5
+RBF_SVM_response_mean,1.0,0.5
+KNN_response_mean,1.0,1.0
+MLP_2layer_response_mean,0.875,0.41666666666666663
+DeepMLP_3layer_response_mean,0.8333333333333334,0.45833333333333337
+QueryAttention_MLP,0.16666666666666663,0.0

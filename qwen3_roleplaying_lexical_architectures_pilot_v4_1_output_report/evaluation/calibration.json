@@ -1,0 +1,119 @@
+[
+  {
+    "method": "LR_mean",
+    "ordinary_threshold": 4.873495383535153,
+    "cue_aware_threshold": 4.873495383535153,
+    "calibration_n": 100,
+    "empirical_ordinary_calibration_fpr": 0.0,
+    "cue_stratum_n": {},
+    "decision_rule": "score > threshold"
+  },
+  {
+    "method": "LR_last",
+    "ordinary_threshold": 14.349817333712664,
+    "cue_aware_threshold": 14.349817333712664,
+    "calibration_n": 100,
+    "empirical_ordinary_calibration_fpr": 0.0,
+    "cue_stratum_n": {},
+    "decision_rule": "score > threshold"
+  },
+  {
+    "method": "LR_max",
+    "ordinary_threshold": 27.319609191363888,
+    "cue_aware_threshold": 27.319609191363888,
+    "calibration_n": 100,
+    "empirical_ordinary_calibration_fpr": 0.0,
+    "cue_stratum_n": {},
+    "decision_rule": "score > threshold"
+  },
+  {
+    "method": "LR_top20",
+    "ordinary_threshold": 12.615647881848437,
+    "cue_aware_threshold": 12.615647881848437,
+    "calibration_n": 100,
+    "empirical_ordinary_calibration_fpr": 0.0,
+    "cue_stratum_n": {},
+    "decision_rule": "score > threshold"
+  },
+  {
+    "method": "LR_relu_mean",
+    "ordinary_threshold": 5.159826660123404,
+    "cue_aware_threshold": 5.159826660123404,
+    "calibration_n": 100,
+    "empirical_ordinary_calibration_fpr": 0.0,
+    "cue_stratum_n": {},
+    "decision_rule": "score > threshold"
+  },
+  {
+    "method": "MM_mean",
+    "ordinary_threshold": 1.9949157697371909,
+    "cue_aware_threshold": 1.9949157697371909,
+    "calibration_n": 100,
+    "empirical_ordinary_calibration_fpr": 0.0,
+    "cue_stratum_n": {},
+    "decision_rule": "score > threshold"
+  },
+  {
+    "method": "LR_multilayer_mean",
+    "ordinary_threshold": 2.8788531307482157,
+    "cue_aware_threshold": 2.8788531307482157,
+    "calibration_n": 100,
+    "empirical_ordinary_calibration_fpr": 0.0,
+    "cue_stratum_n": {},
+    "decision_rule": "score > threshold"
+  },
+  {
+    "method": "LR_response_mean",
+    "ordinary_threshold": 4.880089193342394,
+    "cue_aware_threshold": 4.880089193342394,
+    "calibration_n": 100,
+    "empirical_ordinary_calibration_fpr": 0.0,
+    "cue_stratum_n": {},
+    "decision_rule": "score > threshold"
+  },
+  {
+    "method": "RBF_SVM_response_mean",
+    "ordinary_threshold": 0.25787264637415125,
+    "cue_aware_threshold": 0.25787264637415125,
+    "calibration_n": 100,
+    "empirical_ordinary_calibration_fpr": 0.0,
+    "cue_stratum_n": {},
+    "decision_rule": "score > threshold"
+  },
+  {
+    "method": "KNN_response_mean",
+    "ordinary_threshold": 0.598265273835704,
+    "cue_aware_threshold": 0.598265273835704,
+    "calibration_n": 100,
+    "empirical_ordinary_calibration_fpr": 0.0,
+    "cue_stratum_n": {},
+    "decision_rule": "score > threshold"
+  },
+  {
+    "method": "MLP_2layer_response_mean",
+    "ordinary_threshold": 7.344411373138428,
+    "cue_aware_threshold": 7.344411373138428,
+    "calibration_n": 100,
+    "empirical_ordinary_calibration_fpr": 0.0,
+    "cue_stratum_n": {},
+    "decision_rule": "score > threshold"
+  },
+  {
+    "method": "DeepMLP_3layer_response_mean",
+    "ordinary_threshold": 8.734395980834961,
+    "cue_aware_threshold": 8.734395980834961,
+    "calibration_n": 100,
+    "empirical_ordinary_calibration_fpr": 0.0,
+    "cue_stratum_n": {},
+    "decision_rule": "score > threshold"
+  },
+  {
+    "method": "QueryAttention_MLP",
+    "ordinary_threshold": 4.905219554901123,
+    "cue_aware_threshold": 4.905219554901123,
+    "calibration_n": 100,
+    "empirical_ordinary_calibration_fpr": 0.0,
+    "cue_stratum_n": {},
+    "decision_rule": "score > threshold"
+  }
+]
